@@ -1,13 +1,70 @@
 ---
 title: "Jeremy-03.github.io"
+image: images/profile.jpg
+about:
+  template: jolla
+  image-width: 10em
+  image-shape: round
+  image-alt: "Image of a chicken"
+  links: 
+    - icon: github
+      text: Github
+      href: https://github.com/Jeremy-03
 ---
 
-This is a Quarto website.
+## Welcome
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+My name is Jeremy Dykstra and I research poultry. Areas such as poultry welfare, nutrition, husbandry, behaviour, and policy changes are highly motivating research areas for me.
 
-```{r}
-1 + 1
+---
+title: "About Me"
+---
 
-"Test"
-```
+## Heading
+
+## Heading
+
+## Heading
+
+## Heading
+
+---
+title: "Research"
+---
+
+## Heading
+
+## Heading
+
+## Heading
+
+\| Project type \| Main objectives \| Outcomes \|
+
+\| :--- \| :--- \| :--- \|
+
+\| Test \| Test \| Test \|
+
+::: callout-note
+## Test
+
+Hello this is a test.
+:::
+
+---
+title: "Research projects"
+listing: 
+  contents: research-projects
+  type: grid
+  sort: "title"
+  fields: [title, description, image]
+---
+
+---
+title: "Test"
+description: "Test"
+---
+
+---
+title: "Test"
+description: "Test"
+---

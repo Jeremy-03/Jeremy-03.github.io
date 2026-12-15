@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Jeremy-03.github.io",
+    "title": "Test",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2\n\n\"Test\"\n\n[1] \"Test\""
+    "text": "My name is Jeremy Dykstra and I research poultry. Areas such as poultry welfare, nutrition, husbandry, behaviour, and policy changes are highly motivating research areas for me."
   },
   {
     "objectID": "about.html",
@@ -12,5 +12,61 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "Test",
+    "section": "",
+    "text": "My name is Jeremy Dykstra and I research poultry. Areas such as poultry welfare, nutrition, husbandry, behaviour, and policy changes are highly motivating research areas for me."
+  },
+  {
+    "objectID": "index.html#heading",
+    "href": "index.html#heading",
+    "title": "Test",
+    "section": "Heading",
+    "text": "Heading"
+  },
+  {
+    "objectID": "index.html#heading-1",
+    "href": "index.html#heading-1",
+    "title": "Test",
+    "section": "Heading",
+    "text": "Heading"
+  },
+  {
+    "objectID": "index.html#heading-2",
+    "href": "index.html#heading-2",
+    "title": "Test",
+    "section": "Heading",
+    "text": "Heading"
+  },
+  {
+    "objectID": "index.html#heading-3",
+    "href": "index.html#heading-3",
+    "title": "Test",
+    "section": "Heading",
+    "text": "Heading"
+  },
+  {
+    "objectID": "index.html#heading-4",
+    "href": "index.html#heading-4",
+    "title": "Test",
+    "section": "Heading",
+    "text": "Heading"
+  },
+  {
+    "objectID": "index.html#heading-5",
+    "href": "index.html#heading-5",
+    "title": "Test",
+    "section": "Heading",
+    "text": "Heading"
+  },
+  {
+    "objectID": "index.html#heading-6",
+    "href": "index.html#heading-6",
+    "title": "Test",
+    "section": "Heading",
+    "text": "Heading\n| Project type | Main objectives | Outcomes |\n| :— | :— | :— |\n| Test | Test | Test |\n\n\n\n\n\n\nNoteTest\n\n\n\nHello this is a test."
   }
 ]

@@ -4,11 +4,24 @@ project:
 
 website:
   title: "Jeremy-03.github.io"
+  favicon: images/favicon.png #adding a favicon for the assignment
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+        
+      - href: about.qmd
+        text: About
+  
+      - text: Research
+        menu: 
+          - href: research.qmd
+            text: Research overview
+          - href: projects.qmd
+            text: Projects
+        
+      - href: publications.qmd
+        text: Publications
 
 format:
   html:
