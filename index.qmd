@@ -1,6 +1,6 @@
 ---
-title: "Jeremy-03.github.io"
-image: images/profile.jpg
+title: "Poultry welfare profile"
+image: images/Chicken.png
 about:
   template: jolla
   image-width: 10em
@@ -17,7 +17,7 @@ about:
 My name is Jeremy Dykstra and I research poultry. Areas such as poultry welfare, nutrition, husbandry, behaviour, and policy changes are highly motivating research areas for me.
 
 ---
-title: "About Me"
+title: "About"
 ---
 
 ## Heading
@@ -38,16 +38,16 @@ title: "Research"
 
 ## Heading
 
-\| Project type \| Main objectives \| Outcomes \|
-
-\| :--- \| :--- \| :--- \|
-
-\| Test \| Test \| Test \|
+| Project type | Main objectives | Outcomes |
+|--------------|-----------------|----------|
+|              |                 |          |
+|              |                 |          |
+|              |                 |          |
 
 ::: callout-note
-## Test
+## Did you know?
 
-Hello this is a test.
+Chickens are among the most farmed land animal globally. This scale of production further warrants investigation into their health and welfare.
 :::
 
 ---

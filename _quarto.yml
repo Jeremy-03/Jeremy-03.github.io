@@ -4,7 +4,7 @@ project:
 
 website:
   title: "Jeremy-03.github.io"
-  favicon: images/favicon.png #adding a favicon for the assignment
+  favicon: images/Chicken.png 
   navbar:
     left:
       - href: index.qmd
