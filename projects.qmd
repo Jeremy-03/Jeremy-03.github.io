@@ -1,0 +1,11 @@
+---
+title: "Projects"
+---
+
+## Hypothetical future projects
+
+| Project type | Main objectives                                                          | Outcomes                                                       |
+|--------------|--------------------------------------------------------------------------|----------------------------------------------------------------|
+| Behaviour    | Monitoring chick behaviour during early access to feed from the hatchery | Policy guidance on best practices for early-feeding for chicks |
+| Nutrition    | Improve Ca2+ absorption in laying hens through feed additives            | Novel and sustainable commercial layer diets                   |
+| Welfare      | Broiler structural enrichment in the form of cooling ramps               | Physical ramps to implement in commercial broiler houses       |

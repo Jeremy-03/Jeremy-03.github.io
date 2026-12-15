@@ -1,5 +1,5 @@
 ---
-title: "Poultry welfare profile"
+title: "Poultry welfare research"
 image: images/Chicken.png
 about:
   template: jolla
@@ -14,57 +14,10 @@ about:
 
 ## Welcome
 
-My name is Jeremy Dykstra and I research poultry. Areas such as poultry welfare, nutrition, husbandry, behaviour, and policy changes are highly motivating research areas for me.
-
----
-title: "About"
----
-
-## Heading
-
-## Heading
-
-## Heading
-
-## Heading
-
----
-title: "Research"
----
-
-## Heading
-
-## Heading
-
-## Heading
-
-| Project type | Main objectives | Outcomes |
-|--------------|-----------------|----------|
-|              |                 |          |
-|              |                 |          |
-|              |                 |          |
+My name is Jeremy Dykstra and I am intersted in the following areas in poultry: welfare, nutrition, husbandry, behaviour, and policy changes.
 
 ::: callout-note
 ## Did you know?
 
 Chickens are among the most farmed land animal globally. This scale of production further warrants investigation into their health and welfare.
 :::
-
----
-title: "Research projects"
-listing: 
-  contents: research-projects
-  type: grid
-  sort: "title"
-  fields: [title, description, image]
----
-
----
-title: "Test"
-description: "Test"
----
-
----
-title: "Test"
-description: "Test"
----

@@ -2,8 +2,10 @@
 title: "About"
 ---
 
-About this site
+## The domesticated chicken
 
-```{r}
-1 + 1
-```
+The domestic chicken (*Gallus gallus domesticus*) are the most numerous bird on Earth. They provide a key animal-based protein source, however, challenges remain in terms of their welfare and overall sustainability with the current farming practices.
+
+## Poultry farming
+
+Poultry farming is an widespread animal production system that comes in many different forms. Whether the production is focused on meat or eggs, various husbandry systems are used with varying degrees of bird welfare, economic productivity, and environmental impact.

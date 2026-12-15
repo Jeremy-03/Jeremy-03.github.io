@@ -2,23 +2,23 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Test",
+    "title": "Poultry welfare research",
     "section": "",
-    "text": "My name is Jeremy Dykstra and I research poultry. Areas such as poultry welfare, nutrition, husbandry, behaviour, and policy changes are highly motivating research areas for me."
+    "text": "My name is Jeremy Dykstra and I am intersted in the following areas in poultry: welfare, nutrition, husbandry, behaviour, and policy changes.\n\n\n\n\n\n\nNoteDid you know?\n\n\n\nChickens are among the most farmed land animal globally. This scale of production further warrants investigation into their health and welfare."
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "The domestic chicken (Gallus gallus domesticus) are the most numerous bird on Earth. They provide a key animal-based protein source, however, challenges remain in terms of their welfare and overall sustainability with the current farming practices."
   },
   {
     "objectID": "index.html#welcome",
     "href": "index.html#welcome",
-    "title": "Test",
+    "title": "Poultry welfare research",
     "section": "",
-    "text": "My name is Jeremy Dykstra and I research poultry. Areas such as poultry welfare, nutrition, husbandry, behaviour, and policy changes are highly motivating research areas for me."
+    "text": "My name is Jeremy Dykstra and I am intersted in the following areas in poultry: welfare, nutrition, husbandry, behaviour, and policy changes.\n\n\n\n\n\n\nNoteDid you know?\n\n\n\nChickens are among the most farmed land animal globally. This scale of production further warrants investigation into their health and welfare."
   },
   {
     "objectID": "index.html#heading",
@@ -68,5 +68,96 @@
     "title": "Test",
     "section": "Heading",
     "text": "Heading\n\n\n\nProject type\nMain objectives\nOutcomes\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNoteDid you know?\n\n\n\nChickens are among the most farmed land animal globally. This scale of production further warrants investigation into their health and welfare."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Reading from the literature is a key part of understanding research concepts. Yet, it is not always taught directly to students and professionals alike. The paper below titled “Perceptions of scientific research literature and strategies for reading papers depend on academic career stage” discussed key strategies for reading papers.\nLink to paper:\nhttps://doi.org/10.1371/journal.pone.0189753"
+  },
+  {
+    "objectID": "publications.html#test",
+    "href": "publications.html#test",
+    "title": "publications",
+    "section": "",
+    "text": "Test"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Project type\nMain objectives\nOutcomes\n\n\n\n\nBehaviour\nMonitoring chick behaviour during early access to feed from the hatchery\nPolicy guidance on best practices for early-feeding for chicks\n\n\nNutrition\nImprove Ca2+ absorption in laying hens through feed additives\nNovel and sustainable commercial layer diets\n\n\nWelfare\nBroiler structural enrichment in the form of cooling ramps\nPhysical ramps to implement in commercial broiler houses"
+  },
+  {
+    "objectID": "projects.html#test",
+    "href": "projects.html#test",
+    "title": "projects",
+    "section": "",
+    "text": "Test\n\n\n\n\nProject type\nMain objectives\nOutcomes"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Poultry welfare, including the physical and mental state of domesticated poultry, is a field of growing interest. Balancing the natural behaviours which are instinctive to animals with commercial farming productivity must consider key trade-offs informed by scientific data.\n\n\n\nDetermining commercially-viable sustainable diets for poultry, for both broilers (meat chickens) and layers (egg chickens), is a primary focus. Insects, such as black soldier fly larvae (Hermetia illucens), are a promising novel and sustainable feed ingredient.\n\n\n\nComposing systems can be a useful way to manage mortality, leftover feed, manure, and/or used bedding (e.g. straw, shavings). Such system could potentially be implemented on farm or at a local municipality."
+  },
+  {
+    "objectID": "research.html#test",
+    "href": "research.html#test",
+    "title": "research",
+    "section": "",
+    "text": "Test"
+  },
+  {
+    "objectID": "about.html#test",
+    "href": "about.html#test",
+    "title": "about",
+    "section": "",
+    "text": "Test"
+  },
+  {
+    "objectID": "publications.html#reading-scientific-papers",
+    "href": "publications.html#reading-scientific-papers",
+    "title": "Publications",
+    "section": "",
+    "text": "Reading from the literature is a key part of understanding research concepts. Yet, it is not always taught directly to students and professionals alike. The paper below titled “Perceptions of scientific research literature and strategies for reading papers depend on academic career stage” discussed key strategies for reading papers.\nLink to paper:\nhttps://doi.org/10.1371/journal.pone.0189753"
+  },
+  {
+    "objectID": "publications.html#selected-poultry-research-papers",
+    "href": "publications.html#selected-poultry-research-papers",
+    "title": "Publications",
+    "section": "Selected poultry research papers",
+    "text": "Selected poultry research papers\nPrimary literature\n\n“Long‐term access to live black soldier fly larvae (Hermetia illucens) stimulates activity and reduces fearfulness of broilers, without affecting health”\n\nhttps://doi.org/10.1038/s41598-020-74514-x\n\n“Artificial selection for improved energy efficiency is reaching its limits in broiler chickens”\n\nhttps://doi.org/10.1038%2Fs41598-018-19231-2\n\n\nReviews\n\n“Genetic selection of broilers and welfare consequences: a review”\n\nhttps://doi.org/10.1080/00439339.2019.1680025"
+  },
+  {
+    "objectID": "about.html#the-domesticated-chicken",
+    "href": "about.html#the-domesticated-chicken",
+    "title": "About",
+    "section": "",
+    "text": "The domestic chicken (Gallus gallus domesticus) are the most numerous bird on Earth. They provide a key animal-based protein source, however, challenges remain in terms of their welfare and overall sustainability with the current farming practices."
+  },
+  {
+    "objectID": "about.html#poultry-farming",
+    "href": "about.html#poultry-farming",
+    "title": "About",
+    "section": "Poultry farming",
+    "text": "Poultry farming\nPoultry farming is an widespread animal production system that comes in many different forms. Whether the production is focused on meat or eggs, various husbandry systems are used with varying degrees of bird welfare, economic productivity, and environmental impact."
+  },
+  {
+    "objectID": "research.html#three-primary-research-interests",
+    "href": "research.html#three-primary-research-interests",
+    "title": "Research",
+    "section": "",
+    "text": "Poultry welfare, including the physical and mental state of domesticated poultry, is a field of growing interest. Balancing the natural behaviours which are instinctive to animals with commercial farming productivity must consider key trade-offs informed by scientific data.\n\n\n\nDetermining commercially-viable sustainable diets for poultry, for both broilers (meat chickens) and layers (egg chickens), is a primary focus. Insects, such as black soldier fly larvae (Hermetia illucens), are a promising novel and sustainable feed ingredient.\n\n\n\nComposing systems can be a useful way to manage mortality, leftover feed, manure, and/or used bedding (e.g. straw, shavings). Such system could potentially be implemented on farm or at a local municipality."
+  },
+  {
+    "objectID": "projects.html#hypothetical-future-projects",
+    "href": "projects.html#hypothetical-future-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "Project type\nMain objectives\nOutcomes\n\n\n\n\nBehaviour\nMonitoring chick behaviour during early access to feed from the hatchery\nPolicy guidance on best practices for early-feeding for chicks\n\n\nNutrition\nImprove Ca2+ absorption in laying hens through feed additives\nNovel and sustainable commercial layer diets\n\n\nWelfare\nBroiler structural enrichment in the form of cooling ramps\nPhysical ramps to implement in commercial broiler houses"
   }
 ]

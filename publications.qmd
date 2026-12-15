@@ -1,0 +1,29 @@
+---
+title: "Publications"
+---
+
+## Reading scientific papers
+
+Reading from the literature is a key part of understanding research concepts. Yet, it is not always taught directly to students and professionals alike. The paper below titled "Perceptions of scientific research literature and strategies for reading papers depend on academic career stage" discussed key strategies for reading papers.
+
+**Link to paper:**
+
+<https://doi.org/10.1371/journal.pone.0189753>
+
+## Selected poultry research papers
+
+**Primary literature**
+
+-   "Long‐term access to live black soldier fly larvae (Hermetia illucens) stimulates activity and reduces fearfulness of broilers, without affecting health"
+
+    -   <https://doi.org/10.1038/s41598-020-74514-x>
+
+-   "Artificial selection for improved energy efficiency is reaching its limits in broiler chickens"
+
+    -   <https://doi.org/10.1038%2Fs41598-018-19231-2>
+
+**Reviews**
+
+-   "Genetic selection of broilers and welfare consequences: a review"
+
+    -   <https://doi.org/10.1080/00439339.2019.1680025>
