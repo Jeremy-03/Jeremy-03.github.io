@@ -6,10 +6,6 @@ title: "About"
 
 To learn more about poultry welfare some background context is required. Choose from the following 2 options to learn more about either chickens or poultry farming.
 
-::: {layout-ncol=2}
-
 [1) The domesticated chicken](chicken_about.qmd)
 
 [2) Poultry farming](poultry_farming_about)
-
-:::
