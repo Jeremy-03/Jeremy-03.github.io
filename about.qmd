@@ -1,11 +1,13 @@
 ---
 title: "About"
+listing: 
+  contents:
+    - chicken_about.qmd
+    - poultry_farming_about.qmd
+  type: grid
+  grid-columns: 2
 ---
 
 ## What background do you need?
 
 To learn more about poultry welfare some background context is required. Choose from the following 2 options to learn more about either chickens or poultry farming.
-
-[1) The domesticated chicken](chicken_about.qmd)
-
-[2) Poultry farming](poultry_farming_about)
