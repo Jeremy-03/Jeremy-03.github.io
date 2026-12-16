@@ -11,7 +11,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "The domestic chicken (Gallus gallus domesticus) are the most numerous bird on Earth. They provide a key animal-based protein source, however, challenges remain in terms of their welfare and overall sustainability with the current farming practices."
+    "text": "To learn more about poultry welfare some background context is required. Choose from the following 2 options to learn more about either chickens or poultry farming.\n\n\n\n1) The domesticated chicken\n\n\n2) Poultry farming"
   },
   {
     "objectID": "index.html#welcome",
@@ -159,5 +159,40 @@
     "title": "Projects",
     "section": "",
     "text": "Project type\nMain objectives\nOutcomes\n\n\n\n\nBehaviour\nMonitoring chick behaviour during early access to feed from the hatchery\nPolicy guidance on best practices for early-feeding for chicks\n\n\nNutrition\nImprove Ca2+ absorption in laying hens through feed additives\nNovel and sustainable commercial layer diets\n\n\nWelfare\nBroiler structural enrichment in the form of cooling ramps\nPhysical ramps to implement in commercial broiler houses"
+  },
+  {
+    "objectID": "about.html#what-background-do-you-need",
+    "href": "about.html#what-background-do-you-need",
+    "title": "About",
+    "section": "",
+    "text": "To learn more about poultry welfare some background context is required. Choose from the following 2 options to learn more about either chickens or poultry farming.\n\n\n\n1) The domesticated chicken\n\n\n2) Poultry farming"
+  },
+  {
+    "objectID": "poultry_farming_about.html",
+    "href": "poultry_farming_about.html",
+    "title": "poultry_farming_about",
+    "section": "",
+    "text": "Poultry farming is an widespread animal production system that comes in many different forms. Whether the production is focused on meat or eggs, various husbandry systems are used with varying degrees of bird welfare, economic productivity, and environmental impact."
+  },
+  {
+    "objectID": "poultry_farming_about.html#poultry-farming",
+    "href": "poultry_farming_about.html#poultry-farming",
+    "title": "poultry_farming_about",
+    "section": "",
+    "text": "Poultry farming is an widespread animal production system that comes in many different forms. Whether the production is focused on meat or eggs, various husbandry systems are used with varying degrees of bird welfare, economic productivity, and environmental impact."
+  },
+  {
+    "objectID": "chicken_about.html",
+    "href": "chicken_about.html",
+    "title": "chicken_about",
+    "section": "",
+    "text": "The domestic chicken (Gallus gallus domesticus) are the most numerous bird on Earth. They provide a key animal-based protein source, however, challenges remain in terms of their welfare and overall sustainability with the current farming practices."
+  },
+  {
+    "objectID": "chicken_about.html#the-domesticated-chicken",
+    "href": "chicken_about.html#the-domesticated-chicken",
+    "title": "chicken_about",
+    "section": "",
+    "text": "The domestic chicken (Gallus gallus domesticus) are the most numerous bird on Earth. They provide a key animal-based protein source, however, challenges remain in terms of their welfare and overall sustainability with the current farming practices."
   }
 ]
